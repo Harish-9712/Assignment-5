@@ -1,0 +1,47 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.chat-box {
+  width: 330px;
+  height: 500px;
+  background: url(bg\ img.jpg);
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+  color: #ffffff;
+}
+
+.header {
+  background: #323f4b;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  margin-top: -10px;
+  margin-left: -10px;
+  margin-right: -10px;
+
+  
+}
+
+.message {
+  max-width: 75%;
+  padding: 10px;
+  margin: 8px;
+  border-radius: 8px;
+}
+
+.left {
+  background: #47a3f3;
+  text-align: left;
+}
+
+.right {
+  background: #52606d;
+  margin-left: auto;
+  text-align: right;
+}
